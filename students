@@ -1,0 +1,22 @@
+public class Students 
+{
+public static void main(String[] args) {
+	String Name= "shanmuga";
+	int Rollnum=4223;
+	String Subject1="English";
+	String Subject2="Tamil";
+	int Sub1=95;
+	int Sub2=95;
+	int TotalMarks=Sub1+Sub2;
+	System.out.println("Name:"+Name);
+	System.out.println("Rollnum:"+Rollnum);
+	System.out.println("Subject:"+Subject1);
+	System.out.println("Subject:"+Subject2);
+    System.out.println("TotalMarks:"+TotalMarks);
+	
+	
+	
+	
+}
+
+}
